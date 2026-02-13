@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/valentinka/static/css/main.98ae23be.css",
+    "main.js": "/valentinka/static/js/main.35b99bdd.js",
+    "index.html": "/valentinka/index.html",
+    "main.98ae23be.css.map": "/valentinka/static/css/main.98ae23be.css.map",
+    "main.35b99bdd.js.map": "/valentinka/static/js/main.35b99bdd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.98ae23be.css",
+    "static/js/main.35b99bdd.js"
+  ]
+}
